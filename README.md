@@ -1,7 +1,7 @@
 # nv_gpu_tools
 
 # TODO:
-- clean up lots of dogshit AI slop
+- clean up AI slop
 
 # clone:
 `git clone --recurse-submodules todo_git_link`
