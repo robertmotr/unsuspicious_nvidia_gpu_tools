@@ -18,6 +18,9 @@ Inside the directory:
 - See Makefile for more details if anything goes wrong.
 
 # Usage:
+TODO: update this
+- try running the binaries in `build/` if you're curious
+
 this follows the steps of going from getting a physical address to getting hardware counters running the hardware mapping that physical address.
 
 ## rm_client:
