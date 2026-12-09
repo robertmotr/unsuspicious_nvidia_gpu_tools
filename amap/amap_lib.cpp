@@ -108,6 +108,7 @@ static int queryConf(
     pAmapConf->uNumBanks = 16;
 
     // integdev_gpu_drv/integ/gpu_drv/stage_rel/drivers/resman/src/physical/gpu/mem_sys/arch/fermi/mem_sys_partition_gf100.c:1813 - RM: 4 << COL, a field of NV_PFB_FBPA_CFG1 (root only)
+    // ^^^^ this would settle if its actually 2kb or 4kb but we need root
     // integdev_gpu_drv/integ/gpu_drv/stage_rel/drivers/resman/src/physical/gpu/mem_sys/arch/fermi/mem_sys_partition_gf100.c:1672 - DRAM_PAGE_STRIDE = (8 << COL) * FBPAs: the same COL, no root
     pAmapConf->uDramPageSize = uDramPageStride / uFbpaCount / 2;
 
